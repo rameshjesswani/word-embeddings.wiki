@@ -1,4 +1,4 @@
-* Also known as **vector space model**
+* Also known as **vector space model**, **Distributional semantic model**, **Distributed representation**, and **Semantic vector space** 
 * Word Embedding is an approach that represent words in the form of vectors and also captures their meaning. 
 * Furthermore, words with similar meaning lie closer to each other in the vector space. 
 * They were introduced to overcome the problems of simpler bag-of-word model. 
