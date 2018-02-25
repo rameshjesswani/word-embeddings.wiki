@@ -6,7 +6,7 @@
 * * Like this, for every word, we can specify 1 for that word and rest of words are represented as 0
 * * But there will be problems due to that:
 * * * It is very cumbersome for the computers as they have to deal with these huge columns, as for each word we need one column to represent, where respective word would have entry 1 and rest other words will be represented by 0
-* * * One-hot representation does not reveal any similarity or relations between words, like **tiger** is very similar to **tigers**
+* * * One-hot representation does not reveal any similarity or relations between words, like **tiger** is very similar to **tigers**. 
 * * * They are likely to run into over-fitting, this means our machine learning algorithms are likely to focus on random fluctuations of ones and zeros, can be considered as patterns. In other words, machine learning algorithm may learn noise 
 
 
